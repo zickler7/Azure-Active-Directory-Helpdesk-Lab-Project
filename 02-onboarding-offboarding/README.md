@@ -50,4 +50,4 @@ The account is disabled, has no group memberships, and sits in `OU=Disabled`.
 - In a real company, this would also include removing mailbox access, licences and MFA devices, and following the HR leaver ticket.
 
 ## Next improvement
-Automate this for several leavers from a CSV file (see `03-bulk-offboarding`).
+Automate this for several leavers from a CSV file.
