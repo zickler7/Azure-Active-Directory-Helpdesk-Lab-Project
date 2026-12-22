@@ -14,7 +14,7 @@ Get-ADUser -Identity jsmith -Properties Enabled,MemberOf
 ```
 The account is enabled and a member of the Helpdesk group.
 
-![Before offboarding](screenshots/01-before-offboarding.png)
+![Before offboarding](screenshots/01-before-offboarding.JPG)
 
 ### 2. Disable the account
 ```powershell
@@ -22,7 +22,7 @@ Set-ADUser -Identity jsmith -Enabled $false
 ```
 She can no longer sign in. `Enabled : False` confirms it.
 
-![Account disabled](screenshots/02-account-disabled.png)
+![Account disabled](screenshots/02-account-disabled.JPG)
 
 ### 3. Remove group memberships
 ```powershell
@@ -30,7 +30,7 @@ Remove-ADGroupMember -Identity Helpdesk -Members jsmith -Confirm:$false
 ```
 This removes the permissions she inherited from the group. `MemberOf : {}` confirms it.
 
-![Groups removed](screenshots/03-groups-removed.png)
+![Groups removed](screenshots/03-groups-removed.JPG)
 
 ### 4. Move the account to a Disabled OU
 ```powershell
@@ -39,7 +39,7 @@ Move-ADObject -Identity '<ObjectGUID>' -TargetPath 'OU=Disabled,DC=lab,DC=local'
 ```
 Keeping leavers in one OU makes them easy to audit and clean up later.
 
-![Moved to Disabled OU](screenshots/04-moved-to-disabled-ou.png)
+![Moved to Disabled OU](screenshots/04-moved-to-disabled-ou.JPG)
 
 ## Result
 The account is disabled, has no group memberships, and sits in `OU=Disabled`.
