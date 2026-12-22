@@ -23,8 +23,8 @@ A hands-on IT service desk lab built in Microsoft Azure. I built it to practise 
 |---|---|---|
 | [01-Setup](01-Setup/README.md) | Deploying the VM, installing AD DS and DNS, promoting the DC | Done |
 | [02-onboarding-offboarding](02-onboarding-offboarding/README.md) | Offboarding a user with PowerShell  | Done |
-| 03-troubleshooting-log | Faults I hit and how I fixed them | Planned |
-| 04-knowledge-base | How-to articles for common helpdesk requests | Planned |
+| [03-troubleshooting-log](03-troubleshooting-log/README.md) | Faults I hit and how I fixed them | Done |
+| [04-knowledge-base](04-knowledge-base/README.md) | How-to articles for common helpdesk requests | Done |
 
 ## Example from the troubleshooting log
 
